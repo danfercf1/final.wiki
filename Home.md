@@ -1,4 +1,5 @@
-# Archivo de Configuracion config/web.php:
+# Archivo de Configuracion
+## config/web.php:
 Modulos:
 En DEV y LIVE
 `'gridview' => [
